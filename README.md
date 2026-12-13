@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Umama Naseer </h1>
 
 <p align="center">
-  <b>Final-year CS Student @ FAST-NUCES Islamabad</b><br/>
+  <b>CS @ FAST-NUCES Islamabad</b><br/>
   AI/ML Engineer · Full-Stack Developer · Robotics Enthusiast
 </p>
 
