@@ -40,21 +40,21 @@ I enjoy blending engineering with design, and I'm open to opportunities in:
 
 ## Featured Projects
 
+## Featured Projects
+
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **AudioGuard** *(FYP)* | ML-powered app classifying real vs. AI-generated speech using audio feature extraction, deep learning, and a real-time Streamlit UI | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
-| **Intelligent Multi-Tool MLOps AI Agent** | MLOps governance agent unifying DVC, MLflow, Airflow 3, FastAPI & Kubernetes with drift guardrails, secret-masked logs, and CI validation | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
-| **SearchPulse ML** | Unsupervised K-Means (`K=4`) engine sorting SEO search metrics into 4 automated playbooks (`0.2915` Silhouette Score, +370% over baseline heuristics) | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
-| **OmniAgent Studio** | Suite of interactive AI agent prototypes and automated workflow pipelines built in Streamlit, n8n, Make & Figma | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
+| **AudioGuard** *(FYP)* | ML-powered app classifying real vs. AI-generated speech using audio feature extraction, deep learning, and a real-time Streamlit UI | [GitHub](https://github.com/Umama123/FYP-AudioGuard) · [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
+| **Intelligent Multi-Tool MLOps AI Agent** | MLOps governance agent unifying DVC, MLflow, Airflow 3, FastAPI & Kubernetes with drift guardrails, secret-masked logs, and CI validation | [GitHub](https://github.com/Umama123/MLOPS-AGENT) · [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
+| **SearchPulse ML** | Unsupervised K-Means (`K=4`) engine sorting SEO search metrics into 4 automated playbooks (`0.2915` Silhouette Score, +370% over baseline heuristics) | [GitHub](https://github.com/Umama123/Machine-Learning-Internship) · [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
+| **OmniAgent Studio** | Suite of interactive AI agent prototypes and automated workflow pipelines built in Streamlit, n8n, Make & Figma | [GitHub](https://github.com/Umama123/Machine-Learning-Internship) · [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
 | **Adaptive Parallel Graph Kernels** | Shared-memory BFS & PageRankDelta comparing sequential CSR, OpenMP, and AVX2 SIMD kernels on graphs up to 23.9M vertices | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
-| **AI Brand Designer** | Generative AI space producing professional brand kits on demand — logos, color palettes, and font recommendations | [Hugging Face](https://huggingface.co/) |
+| **AI Brand Designer** | Generative AI space producing professional brand kits on demand — logos, color palettes, and font recommendations | [Hugging Face](https://huggingface.co/spaces/Umama927/AIBrandDesigner) |
 | **BazarBridge** | B2B procurement platform connecting vendors and officers with real-time offer/counter-offer negotiation and multi-party transaction modeling | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
 | **Housing Price Index Predictor** | Polynomial Ridge Regression model (`L2 + SGD`) on 8 macroeconomic features, deployed on Hugging Face Hub with a Django interface | [GitHub](https://github.com/Umama123/Housing-price-predictor-) |
-| **Regularized Model Optimization** | Benchmarked Logistic Regression, Neural Networks, Random Forest & Gradient Boosting on Fashion MNIST (88% test accuracy) | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
+| **Regularized Model Optimization** | Benchmarked Logistic Regression, Neural Networks, Random Forest & Gradient Boosting on Fashion MNIST (88% test accuracy) | [GitHub](https://github.com/Umama123/Machine-Learning) |
 | **PUMA Robotic Arm Simulation** | Forward/inverse kinematics, motion planning, workspace analysis & trajectory optimization in MATLAB/Simulink | [Case Study](https://umamanaseerportfolio.netlify.app/#projects) |
 | **Gym Management System** | Java OOP gym management system with relational DB for member registration, attendance tracking & membership plans | [GitHub](https://github.com/Umama123/SDA_Project) |
-
----
 
 ## Experience
 
